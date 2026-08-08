@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/devscripts/logo.svg" alt="yt-dlp Logo" width="120" />
+  <img src="https://aayushbaralsite.wordpress.com/wp-content/uploads/2026/08/ytdlp-logo.png" alt="yt-dlp Logo" width="120" />
 </p>
 
 <p align="center">
@@ -16,10 +16,6 @@
 
 <p align="center">
   A pre-configured Windows executable package bundled with <code>yt-dlp</code>, <code>FFmpeg</code> binaries, configuration files, and custom helper scripts for seamless video/audio downloading and streaming extraction.
-</p>
-
-<p align="center">
-  <a href="https://blog.baralaayush.com.np/2026/06/yt-dlp-downloader.html"><strong>📖 Detailed Command Guide & Usage Blog</strong></a>
 </p>
 
 ---
